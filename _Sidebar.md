@@ -1,4 +1,4 @@
-# [Home](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/wiki)
+[# [Home](https://github.com/jcsanchezr1/proyecto-integrador-medisupply/wiki)
 
 # [Semana 1](semana-1)
 
@@ -14,4 +14,4 @@
 
 # [Semana 7](semana-7)
 
-# [Semana 8](semana-8)
+# [Semana 8](semana-8)]
