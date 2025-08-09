@@ -12,4 +12,4 @@
 
 # Video
 
-[Grabación video - Semana 1](pendiente)
+- [Grabación video - Semana 1](pendiente)
