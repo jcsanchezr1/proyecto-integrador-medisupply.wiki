@@ -14,4 +14,4 @@
 
 # [Semana 7](semana-7)
 
-# [Semana 8](semana-8)]
+# [Semana 8](semana-8)
