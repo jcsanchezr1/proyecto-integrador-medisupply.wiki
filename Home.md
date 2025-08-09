@@ -1,5 +1,3 @@
-Welcome to the  wiki!
-
 # Proyecto proyecto-integrador-medisupply
 
 ## Grupo: misw4501-2025-14-proyecto1 - Grupo 05
