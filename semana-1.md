@@ -1,5 +1,6 @@
 # Tablero de las épicas y features
 
+- [Épicas y Features asociados al proyecto (Miro)](https://miro.com/app/board/uXjVJVrWXCU=/)
 - [Tablero épicas y features (Jira)](https://misw4201-202414-grupo13.atlassian.net/jira/software/c/projects/PIM/boards/3/backlog)
 
 # Tablero del proyecto
