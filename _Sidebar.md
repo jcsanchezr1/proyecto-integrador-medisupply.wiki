@@ -1,4 +1,4 @@
-[# [Home](https://github.com/jcsanchezr1/proyecto-integrador-medisupply/wiki)
+[Home](https://github.com/jcsanchezr1/proyecto-integrador-medisupply/wiki)
 
 # [Semana 1](semana-1)
 
