@@ -16,7 +16,7 @@
 
 # Visión de arquitectura
 
-- [Visión de arquitectura](https://drive.google.com/file/d/14mVC6HIOQc1g3GAoL0AqU8DA2_-XeasM/view?usp=sharing)
+- [Visión de arquitectura](https://drive.google.com/file/d/1SaJJcB4orIEaLXCJCIHjGNyqvb85dugv/view?usp=sharing)
 
 # Video
 
