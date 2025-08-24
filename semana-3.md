@@ -1,6 +1,7 @@
 # Hoja de trabajo con objetivos, restricciones y escenarios de calidad.
 
 - [Hoja de trabajo con objetivos, restricciones y requisitos de calidad.](https://drive.google.com/file/d/1blGUBrjo59TG2m1-6xWkhEnSDS5W92SE/view?usp=sharing)
+- [Priorización de escenarios de calidad.](https://drive.google.com/file/d/1RnPQepaReX9xqYGJYHEC2bdDo_Ql7b71/view?usp=sharing)
 
 # Tablero HUs y Escenarios de calidad priorizados
 
