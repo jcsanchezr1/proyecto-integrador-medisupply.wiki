@@ -23,4 +23,4 @@ En el siguiente formato se muestra la forma en que se calculó la capacidad del 
 
 # Video
 
-- [Grabación video - Semana 3](pendiente)
+- [Grabación video - Semana 3](https://voicethread.com/myvoice/thread/31465450/177976785)
