@@ -11,6 +11,8 @@
 
 En el siguiente formato se muestra la forma en que se calculó la capacidad del equipo por puntos de historia, obteniendo como resultado 15 puntos de historia semanales que da un total de 105 puntos.
 
+- [Cálculo de la capacidad del equipo por puntos de historia](https://docs.google.com/spreadsheets/d/1nzZl0QN45LTfR6gohmFqFLntFKA8hYx9/edit?usp=sharing&ouid=105001503799650777386&rtpof=true&sd=true)
+
 # Documento de estrategia de pruebas v2.0
 
 - [Documento de estrategia de pruebas v2.0](https://drive.google.com/file/d/11aBW1xLOhi1Pj4mAnML1gGDgx5TCQXW1/view?usp=sharing)
