@@ -7,6 +7,10 @@
 
 - [Tablero HUs y Escenarios de calidad priorizados (Jira)](https://misw4201-202414-grupo13.atlassian.net/jira/software/c/projects/PIM/boards/3/backlog)
 
+# Cálculo de la capacidad del equipo por puntos de historia
+
+En el siguiente formato se muestra la forma en que se calculó la capacidad del equipo por puntos de historia, obteniendo como resultado 15 puntos de historia semanales que da un total de 105 puntos.
+
 # Documento de estrategia de pruebas v2.0
 
 - [Documento de estrategia de pruebas v2.0](https://drive.google.com/file/d/11aBW1xLOhi1Pj4mAnML1gGDgx5TCQXW1/view?usp=sharing)
