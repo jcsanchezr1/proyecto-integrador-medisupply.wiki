@@ -18,4 +18,4 @@
 
 # Video
 
-- [Grabación video - Semana 4](https://voicethread.com/myvoice/thread/31465450/177976785)
+- [Grabación video - Semana 4](pendiente)
