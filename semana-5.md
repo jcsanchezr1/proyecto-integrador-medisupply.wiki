@@ -18,7 +18,7 @@
 
 # Documento de estrategia de pruebas v3.0
 
-- [Documento de estrategia de pruebas v3.0]()
+- [Documento de estrategia de pruebas v3.0](https://drive.google.com/file/d/15qqcXmkhXx7r4_HJoeO3CC3oKft7G8Fr/view?usp=sharing)
 
 # Video
 
