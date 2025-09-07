@@ -14,7 +14,7 @@
 
 ## Experimento de confidencialidad
 
-- [Experimento de confidencialidad]()
+- [Experimento de confidencialidad](https://drive.google.com/file/d/1dstObz3j1NtwoPs9ZC8H59imKs9eENBb/view?usp=sharing)
 
 # Documento de estrategia de pruebas v3.0
 
