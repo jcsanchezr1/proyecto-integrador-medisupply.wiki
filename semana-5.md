@@ -22,4 +22,4 @@
 
 # Video
 
-- [Grabación video - Semana 5]()
+- [Grabación video - Semana 5](https://voicethread.com/myvoice/thread/31600262)
