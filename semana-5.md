@@ -1,3 +1,7 @@
+# Tablero épicas, features y escenarios de calidad
+
+- [Tablero épicas, features y escenarios de calidad (Jira)](https://misw4201-202414-grupo13.atlassian.net/jira/software/c/projects/PIM/boards/3/backlog)
+
 # Diseño detallado
 
 - [Diseño detallado]()
