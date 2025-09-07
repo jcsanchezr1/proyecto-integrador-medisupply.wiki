@@ -4,7 +4,7 @@
 
 # Diseño detallado
 
-- [Diseño detallado]()
+- [Diseño detallado](https://drive.google.com/file/d/1J8rz0atM0MSb5ly2SLGUolr2OhnIeHI0/view?usp=sharing)
 
 # Diseños de experimentos
 
