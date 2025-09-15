@@ -6,6 +6,10 @@
 
 - [Diagramas de arquitectura](https://drive.google.com/file/d/1Wnbl5xkn0UaeUFw027WiwQxhfWkUP1Du/view)
 
+# Informe de avances - Experimento Integridad
+
+[Informe de avances - Experimento Integridad](https://drive.google.com/file/d/1cKx-qoJjioSG9YSfbbhQLjvXRepNS2gl/view?usp=sharing)
+
 # Prototipado - Mockups
 
 - [Espacio de trabajo de Figma](https://www.figma.com/design/3RFP8YFU1JDL1QLwnNTRp3/MediSupply?node-id=0-1&t=gBawp0mzsUAJOjQ9-1)
