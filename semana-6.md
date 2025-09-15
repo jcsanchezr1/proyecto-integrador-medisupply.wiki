@@ -2,9 +2,9 @@
 
 - [Tablero épicas, features y escenarios de calidad (Jira)](https://misw4201-202414-grupo13.atlassian.net/jira/software/c/projects/PIM/boards/3/backlog)
 
-# Diseño detallado
+# Diagramas de arquitectura
 
-- [Diseño detallado](https://drive.google.com/file/d/1J8rz0atM0MSb5ly2SLGUolr2OhnIeHI0/view?usp=sharing)
+- [Diagramas de arquitectura](https://drive.google.com/file/d/1Wnbl5xkn0UaeUFw027WiwQxhfWkUP1Du/view)
 
 # Prototipado - Mockups
 
