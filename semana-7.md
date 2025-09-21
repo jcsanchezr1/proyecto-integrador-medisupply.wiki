@@ -8,7 +8,7 @@
 
 # Informe de avances - Experimento Disponibilidad
 
-[Informe de avances - Experimento Disponibilidad]()
+- [Informe de avances - Experimento Disponibilidad]()
 
 # Validación de prototipos
 
