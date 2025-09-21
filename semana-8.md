@@ -1,6 +1,6 @@
 # Validación - Mockups
 
-- [Guion de validación](pendiente)
+- [Guion de validación](https://drive.google.com/file/d/1-j8gbapv8aGjH9Ri0FBFZx5D8-28wdeA/view?usp=sharing)
 - [Hallazgos relevantes](pendiente)
 
 # Prototipos finales
