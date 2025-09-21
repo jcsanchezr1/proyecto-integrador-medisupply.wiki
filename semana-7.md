@@ -5,10 +5,12 @@
 # Diagramas de arquitectura
 
 - [Diagramas de arquitectura](https://drive.google.com/file/d/1Wnbl5xkn0UaeUFw027WiwQxhfWkUP1Du/view)
+- [Diseño detallado de arquitectura]()
 
-# Informe de avances - Experimento Disponibilidad
+# Experimentos
 
-- [Informe de avances - Experimento Disponibilidad]()
+- [Informe de evidencias]()
+- [Análisis y resultados]()
 
 # Validación de prototipos
 
