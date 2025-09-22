@@ -9,7 +9,6 @@
 
 # Experimentos
 
-- [Repositorio]()
 - [Informe de evidencias](https://drive.google.com/file/d/1tlnYbuKK9eJMBcO3kOpi-p--y8kBPxJi/view?usp=sharing)
 - [Análisis y resultados](https://drive.google.com/file/d/1ymIgELvzn71BNlkUyZ8Rnf_V65dtoWVC/view?usp=sharing)
 
