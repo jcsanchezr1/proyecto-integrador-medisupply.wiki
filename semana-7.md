@@ -26,4 +26,4 @@
 
 # Video
 
-- [Grabación video - Semana 7]()
+- [Grabación video - Semana 7](https://voicethread.com/myvoice/thread/31669313)
