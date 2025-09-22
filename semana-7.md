@@ -5,12 +5,12 @@
 # Diagramas de arquitectura
 
 - [Diagramas de arquitectura](https://drive.google.com/file/d/1Wnbl5xkn0UaeUFw027WiwQxhfWkUP1Du/view)
-- [Diseño detallado de arquitectura]()
+- [Diseño detallado de arquitectura](https://drive.google.com/file/d/1BeOXnhZQYG__ULnSS09cZN26sqQWy1c9/view?usp=sharing)
 
 # Experimentos
 
-- [Informe de evidencias]()
-- [Análisis y resultados]()
+- [Informe de evidencias](https://drive.google.com/file/d/1tlnYbuKK9eJMBcO3kOpi-p--y8kBPxJi/view?usp=sharing)
+- [Análisis y resultados](https://drive.google.com/file/d/1ymIgELvzn71BNlkUyZ8Rnf_V65dtoWVC/view?usp=sharing)
 
 # Validación de prototipos
 
