@@ -1,7 +1,7 @@
 # Arquitectura del proyecto
 
 - [Diagramas de arquitectura](https://drive.google.com/file/d/1XAR3bGaTcG1XZulhkM7JtnKfXmudvT-t/view?usp=drive_link)
-- [Documento final de arquitectura](pendiente)
+- [Documento final de arquitectura](https://drive.google.com/file/d/1Nkrobura84TYtCdaekbeszAh5gHvhapx/view?usp=sharing)
 
 # Historias de usuario detalladas - Jira
 
@@ -16,6 +16,7 @@
 
 # Documentación técnica
 
+- [Acta de constitución](pendiente)
 - [Manual de usuario](https://drive.google.com/file/d/1x3_aelLx3USyD22l4LUE1fWcNearqMXA/view?usp=sharing)
 - [Sistema de diseño](https://drive.google.com/file/d/1IAaSpT0UDtS7vKLtmlDEh4RbJFNEiYRX/view?usp=sharing)
 - [Estrategia de pruebas](pendiente)
