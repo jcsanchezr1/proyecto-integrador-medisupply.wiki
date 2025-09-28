@@ -18,7 +18,9 @@
 
 - [Manual de usuario](https://drive.google.com/file/d/1x3_aelLx3USyD22l4LUE1fWcNearqMXA/view?usp=sharing)
 - [Sistema de diseño](https://drive.google.com/file/d/1IAaSpT0UDtS7vKLtmlDEh4RbJFNEiYRX/view?usp=sharing)
-- [Estrategia de pruebas](https://www.figma.com/design/3RFP8YFU1JDL1QLwnNTRp3/MediSupply?node-id=0-1&t=vrNSvEyBKB77GirO-1)
+- [Estrategia de pruebas](pendiente)
+- [Experimento Integridad - Análisis de resultados](pendiente)
+- [Experimento Confidencialidad - Análisis de resultados](pendiente)
 
 # Lecciones aprendidas
 
