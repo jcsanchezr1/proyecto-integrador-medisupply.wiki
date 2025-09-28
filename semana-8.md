@@ -1,6 +1,6 @@
 # Arquitectura del proyecto
 
-- [Diagramas de arquitectura](pendiente)
+- [Diagramas de arquitectura](https://drive.google.com/file/d/1XAR3bGaTcG1XZulhkM7JtnKfXmudvT-t/view?usp=drive_link)
 - [Documento final de arquitectura](pendiente)
 
 # Historias de usuario detalladas - Jira
