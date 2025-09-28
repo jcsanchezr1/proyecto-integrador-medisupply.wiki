@@ -25,7 +25,7 @@
 
 # Lecciones aprendidas
 
-- [Lecciones aprendidas](pendiente)
+- [Lecciones aprendidas](https://drive.google.com/file/d/1GjYoW840h1IpbwMnYZvAP4PVU2cNVq3-/view?usp=sharing)
 
 # Video
 
