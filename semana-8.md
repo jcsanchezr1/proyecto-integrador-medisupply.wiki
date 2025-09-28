@@ -20,8 +20,8 @@
 - [Manual de usuario](https://drive.google.com/file/d/1x3_aelLx3USyD22l4LUE1fWcNearqMXA/view?usp=sharing)
 - [Sistema de diseño](https://drive.google.com/file/d/1IAaSpT0UDtS7vKLtmlDEh4RbJFNEiYRX/view?usp=sharing)
 - [Estrategia de pruebas](pendiente)
-- [Experimento Integridad - Análisis de resultados](pendiente)
-- [Experimento Confidencialidad - Análisis de resultados](pendiente)
+- [Informe de evidencias de los experimentos (Integridad - Confidencialidad)](https://drive.google.com/file/d/1tlnYbuKK9eJMBcO3kOpi-p--y8kBPxJi/view?usp=sharing)
+- [Análisis y resultados de los experimentos (Integridad - Confidencialidad)](https://drive.google.com/file/d/1ymIgELvzn71BNlkUyZ8Rnf_V65dtoWVC/view?usp=sharing)
 
 # Lecciones aprendidas
 
