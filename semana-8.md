@@ -16,7 +16,7 @@
 
 # Documentación técnica
 
-- [Acta de constitución](pendiente)
+- [Acta de constitución](https://drive.google.com/file/d/1srLpgu2ctztm08d8hn7qJHk-3vHQH2ta/view?usp=sharing)
 - [Manual de usuario](https://drive.google.com/file/d/1x3_aelLx3USyD22l4LUE1fWcNearqMXA/view?usp=sharing)
 - [Sistema de diseño](https://drive.google.com/file/d/1IAaSpT0UDtS7vKLtmlDEh4RbJFNEiYRX/view?usp=sharing)
 - [Estrategia de pruebas](pendiente)
