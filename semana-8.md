@@ -29,4 +29,4 @@
 
 # Video
 
-- [Grabación video - Semana 8](pendiente)
+- [Grabación video - Semana 8](https://voicethread.com/myvoice/thread/31696541)
