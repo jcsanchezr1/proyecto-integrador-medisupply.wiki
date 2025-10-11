@@ -8,7 +8,7 @@
 - [Pipeline GitHub Action proyecto autenticador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autenticador-backend/actions)
 - [Pipeline GitHub Action proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/actions)
 - [Pipeline GitHub Action proyecto inventarios](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/actions)
-- [Pipeline GitHub Action pedidos autorizador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/actions)
+- [Pipeline GitHub Action proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/actions)
 
 ### Web
 - [Documento Ejecucion CI/CD evidencia Web](#)
@@ -29,6 +29,11 @@
 
 ### Backend
 - [Evidencias de commits y PR Backend](#)
+- [Evidencias de commits proyecto autorizador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autorizador-backend/commits/main/)
+- [Evidencias de commits proyecto autenticador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autenticador-backend/commits/main/)
+- [Evidencias de commits proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/commits/develop/)
+- [Evidencias de commits proyecto inventarios](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/commits/develop/)
+- [Evidencias de commits proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/commits/develop/)
 
 
 ### Web
