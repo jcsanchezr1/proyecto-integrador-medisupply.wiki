@@ -58,7 +58,7 @@
 
 ---
 
-## Ejecución de pruebas (10 puntos)
+## Ejecución de pruebas
 
 ### Backend
 - [Evidencias de pruebas unitarias y de API Backend](https://drive.google.com/file/d/1HoJUK9x8jTimKXhn0iSkQB3wsdlKd_ew/view?usp=sharing)
