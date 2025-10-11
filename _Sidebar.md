@@ -12,4 +12,4 @@
 
 ## Proyecto 2
 
-- [Semana 9](semana-9)
+- [Semana 1](semana-9)
