@@ -25,10 +25,9 @@
 
 ---
 
-## Commits / Pull Request (15 puntos)
+## Commits / Pull Request
 
 ### Backend
-- [Evidencias de commits y PR Backend](#)
 - [Evidencias de commits proyecto autorizador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autorizador-backend/commits/main/)
 - [Evidencias de commits proyecto autenticador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autenticador-backend/commits/main/)
 - [Evidencias de commits proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/commits/develop/)
