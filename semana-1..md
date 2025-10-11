@@ -61,16 +61,14 @@
 ## Ejecución de pruebas (10 puntos)
 
 ### Backend
-- [Evidencias de pruebas unitarias Backend](#)
-- [Resultados de cobertura](#)
+- [Evidencias de pruebas unitarias y de API Backend](https://drive.google.com/file/d/1HoJUK9x8jTimKXhn0iSkQB3wsdlKd_ew/view?usp=sharing)
 
 ### Web
 - [Evidencias de pruebas Web](#)
-- [Resultados de cobertura](#)
+
 
 ### Móvil
 - [Evidencias de pruebas Móvil](#)
-- [Resultados de cobertura](#)
 
 ---
 
