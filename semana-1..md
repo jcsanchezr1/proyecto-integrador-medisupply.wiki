@@ -44,19 +44,17 @@
 
 ---
 
-## Flujo de trabajo y estrategia de versionamiento (10 puntos)
+## Flujo de trabajo y estrategia de versionamiento 
 
 ### Backend
-- [Estrategia de versionamiento Backend](#)
-- [Flujo Git Backend](#)
+
+- [Flujo de trabajo y estrategia de versionamiento Backend](https://drive.google.com/file/d/18-JrShp7LlhiCHDx0cDeK4_DtbWOQB9A/view?usp=sharing)
 
 ### Web
-- [Estrategia de versionamiento Web](#)
-- [Flujo Git Web](#)
+- [Flujo de trabajo y estrategia de versionamiento Web](#)
 
 ### Móvil
-- [Estrategia de versionamiento Móvil](#)
-- [Flujo Git Móvil](#)
+- [Flujo de trabajo y estrategia de versionamiento Móvil](#)
 
 ---
 
