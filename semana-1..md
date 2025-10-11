@@ -29,15 +29,14 @@
 
 ### Backend
 - [Evidencias de commits y PR Backend](#)
-- [Buenas prácticas aplicadas Backend](#)
+
 
 ### Web
 - [Evidencias de commits y PR Web](#)
-- [Buenas prácticas aplicadas Web](#)
+
 
 ### Móvil
 - [Evidencias de commits y PR Móvil](#)
-- [Buenas prácticas aplicadas Móvil](#)
 
 ---
 
