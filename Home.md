@@ -1,6 +1,6 @@
 # Proyecto proyecto-integrador-medisupply
 
-## Grupo: misw4501-2025-14-proyecto1 - Grupo 05
+## Grupo: misw4501-2025-14-proyecto - Grupo 05
 
 ### Integrantes
 
