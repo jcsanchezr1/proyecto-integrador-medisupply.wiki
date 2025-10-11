@@ -71,15 +71,6 @@
 - [Evidencias de pruebas Móvil](#)
 
 ---
-
-## Peer review (opcional)
-- [Documentación de revisiones de código](#)
-
-## Revisión automática de código (opcional)
-- [Configuración de análisis estático](#)
-
----
-
 # Evidencias de avance semanal (15 puntos)
 
 ## Burndown chart (5 puntos)
