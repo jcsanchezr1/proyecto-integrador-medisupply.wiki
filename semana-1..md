@@ -55,7 +55,7 @@
 - [Flujo de trabajo y estrategia de versionamiento Web](https://1drv.ms/b/c/1b5b56004214073a/ESqQ13zF6MdGqGiCpLgHOIIBdzwLtztTmhCHTSreE2haeQ?e=SNWSC8)
 
 ### Móvil
-- [Flujo de trabajo y estrategia de versionamiento Móvil](#)
+- [Flujo de trabajo y estrategia de versionamiento Móvil](https://drive.google.com/file/d/1gFefzFE7D3bQyHufZoFoxFLOW1HMK912/view?usp=sharing)
 
 ---
 
