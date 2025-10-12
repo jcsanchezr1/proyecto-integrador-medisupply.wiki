@@ -16,7 +16,8 @@
 
 ### Móvil
 - [Documento Ejecucion CI evidencia App Móvil](#)
-- [Pipeline Móvil](#)
+- [Pipeline CI Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/actions/workflows/ci.yml)
+- [Pipeline Release Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/actions/workflows/release.yml)
 
 ---
 
