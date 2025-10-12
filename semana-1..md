@@ -11,8 +11,8 @@
 - [Pipeline GitHub Action proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/actions)
 
 ### Web
-- [Documento Ejecucion CI/CD evidencia Web](#)
-- [Pipeline Web](#)
+- [Documento Ejecucion CI/CD evidencia Web](https://1drv.ms/b/c/1b5b56004214073a/EVipl0QxWrFPpUCk0iIjYGABNPu1m-rY9GTp0051mwBkZw?e=31DLaQ)
+- [Pipeline Web](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/actions)
 
 ### Móvil
 - [Documento Ejecucion CI/CD evidencia Backend Móvil](#)
@@ -36,7 +36,8 @@
 
 
 ### Web
-- [Evidencias de commits y PR Web](#)
+- [Evidencias de commits](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/commits/main/)
+- [Evidencias de PRs](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/pulls?q=is%3Apr+is%3Aclosed)
 
 
 ### Móvil
@@ -51,7 +52,7 @@
 - [Flujo de trabajo y estrategia de versionamiento Backend](https://drive.google.com/file/d/18-JrShp7LlhiCHDx0cDeK4_DtbWOQB9A/view?usp=sharing)
 
 ### Web
-- [Flujo de trabajo y estrategia de versionamiento Web](#)
+- [Flujo de trabajo y estrategia de versionamiento Web](https://1drv.ms/b/c/1b5b56004214073a/ESqQ13zF6MdGqGiCpLgHOIIBdzwLtztTmhCHTSreE2haeQ?e=SNWSC8)
 
 ### Móvil
 - [Flujo de trabajo y estrategia de versionamiento Móvil](#)
@@ -64,7 +65,7 @@
 - [Evidencias de pruebas unitarias y de API Backend](https://drive.google.com/file/d/1HoJUK9x8jTimKXhn0iSkQB3wsdlKd_ew/view?usp=sharing)
 
 ### Web
-- [Evidencias de pruebas Web](#)
+- [Evidencias de pruebas Web](https://1drv.ms/b/c/1b5b56004214073a/EX4wagmb-aRPrIYxY_kl0N0BOQzrypkiV2ENh-OmunrEIA?e=TTd3dY)
 
 
 ### Móvil
