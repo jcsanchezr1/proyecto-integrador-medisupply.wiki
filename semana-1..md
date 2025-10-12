@@ -73,7 +73,7 @@
 
 ---
 # Evidencias de avance semanal (15 puntos)
--[Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
+- [Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
 
 ## Burndown chart (5 puntos)
 - [Burndown Chart](#)
