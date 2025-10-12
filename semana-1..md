@@ -15,7 +15,7 @@
 - [Pipeline Web](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/actions)
 
 ### Móvil
-- [Documento Ejecucion CI/CD evidencia Backend Móvil](#)
+- [Documento Ejecucion CI evidencia App Móvil](#)
 - [Pipeline Móvil](#)
 
 ---
