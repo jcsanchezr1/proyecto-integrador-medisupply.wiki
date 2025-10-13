@@ -10,6 +10,10 @@
 - [Pipeline GitHub Action proyecto inventarios](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/actions)
 - [Pipeline GitHub Action proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/actions)
 
+Nota: Se relaciona proyecto de los scripts de la infraestructura del backend. 
+- [Proyecto Infraestructura](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-infraestructura)
+
+
 ### Web
 - [Documento Ejecucion CI/CD evidencia Web](https://1drv.ms/b/c/1b5b56004214073a/EVipl0QxWrFPpUCk0iIjYGABNPu1m-rY9GTp0051mwBkZw?e=31DLaQ)
 - [Pipeline Web](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/actions)
