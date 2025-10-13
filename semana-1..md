@@ -96,7 +96,7 @@ Este gráfico representa el progreso acumulado en la entrega de valor a lo largo
 ---
 
 # Tablero del Proyecto
-- [Tablero del Proyecto](#)
+- [Tablero del Proyecto](https://github.com/users/jcsanchezr1/projects/7/views/1)
 
 ---
 
