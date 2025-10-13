@@ -73,16 +73,17 @@
 - [Evidencias de pruebas Móvil](https://drive.google.com/file/d/1Xo6kY9Yt58LYA-D71-IgDOjkKWMqa6VO/view?usp=sharing)
 
 ---
-# Evidencias de avance semanal (15 puntos)
+# Evidencias de avance semanal
 - [Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
 
-## Burndown chart (5 puntos)
-- [Burndown Chart](#)
+## Burndown chart
+<img width="1606" height="627" alt="image" src="https://github.com/user-attachments/assets/818f3444-a07c-41f4-a32d-d8aa8ac6157e" />
+<img width="1596" height="565" alt="image" src="https://github.com/user-attachments/assets/3d066c4e-5edc-4601-b4d7-889be84a0fac" />
 
-## Velocity chart (5 puntos)
+## Velocity chart
 - [Velocity Chart](#)
 
-## Value chart (5 puntos)
+## Value chart
 - [Value Chart](#)
 
 ---
