@@ -101,4 +101,4 @@ Este gráfico representa el progreso acumulado en la entrega de valor a lo largo
 ---
 
 # Video con evidencias
-- [Video de presentación y evidencias](#)
+- [Video de presentación y evidencias](https://voicethread.com/myvoice/thread/31771787)
