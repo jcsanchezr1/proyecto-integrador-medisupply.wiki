@@ -82,17 +82,17 @@ El Burndown Chart del sprint muestra que el equipo inició con 31 puntos de hist
 - [BurndownChart - Segunda parte](https://drive.google.com/file/d/1biUw8QFr0PP9H2xJ_rrxMbGDnk5gB505/view?usp=sharing)
 
 ## Velocity chart
-- [Velocity Chart](#)
+- [Velocity Chart](https://drive.google.com/file/d/1hfx68o-EPjdA4hLpkRNeyJfHqbPJ8WR0/view?usp=sharing)
 
 ## Value chart
 - [Value Chart](#)
 
 ---
 
-# Tablero del Proyecto (15 puntos)
-- [Tablero del Proyecto en Jira](#)
+# Tablero del Proyecto
+- [Tablero del Proyecto](#)
 
 ---
 
-# Video con evidencias (15 puntos)
+# Video con evidencias
 - [Video de presentación y evidencias](#)
