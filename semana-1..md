@@ -77,6 +77,7 @@
 - [Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
 
 ## Burndown chart
+El Burndown Chart del sprint muestra que el equipo inició con 31 puntos de historia, los cuales aumentaron a 36 debido a cambios de alcance registrados el 6 de octubre. Durante la primera semana, el avance fue constante a partir del 10 de octubre, logrando una reducción progresiva del trabajo pendiente. Se observa una tendencia descendente estable que refleja la finalización de cinco historias de usuario. Aunque el equipo empezó con una carga superior a la planificada, logró mantener un ritmo sostenido de cierre de tareas.
 - [BurndownChart - Primera parte](https://drive.google.com/file/d/1utZ5dw5DnEj_GLHvHBx_qmPgy2tiVPMG/view?usp=sharing)
 - [BurndownChart - Segunda parte](https://drive.google.com/file/d/1biUw8QFr0PP9H2xJ_rrxMbGDnk5gB505/view?usp=sharing)
 
