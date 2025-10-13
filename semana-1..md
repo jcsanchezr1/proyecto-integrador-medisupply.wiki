@@ -77,8 +77,8 @@
 - [Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
 
 ## Burndown chart
-[BurndownChart - Primera parte](https://drive.google.com/file/d/1utZ5dw5DnEj_GLHvHBx_qmPgy2tiVPMG/view?usp=sharing)
-[BurndownChart - Segunda parte](https://drive.google.com/file/d/1biUw8QFr0PP9H2xJ_rrxMbGDnk5gB505/view?usp=sharing)
+- [BurndownChart - Primera parte](https://drive.google.com/file/d/1utZ5dw5DnEj_GLHvHBx_qmPgy2tiVPMG/view?usp=sharing)
+- [BurndownChart - Segunda parte](https://drive.google.com/file/d/1biUw8QFr0PP9H2xJ_rrxMbGDnk5gB505/view?usp=sharing)
 
 ## Velocity chart
 - [Velocity Chart](#)
