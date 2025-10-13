@@ -82,6 +82,7 @@ El Burndown Chart del sprint muestra que el equipo inició con 31 puntos de hist
 - [BurndownChart - Segunda parte](https://drive.google.com/file/d/1biUw8QFr0PP9H2xJ_rrxMbGDnk5gB505/view?usp=sharing)
 
 ## Velocity chart
+En el Velocity Chart del Sprint 1(Semana 1) se observa que el equipo inició con 31 puntos de historia y el alcance aumentó a 36 durante la ejecución, lo que indica que se añadieron nuevas tareas o ajustes al sprint. A pesar de este incremento, el equipo completó 15 puntos en la primera semana, lo que demuestra un buen ritmo de trabajo y compromiso con los objetivos. El gráfico refleja que, aunque aún queda trabajo por realizar, el avance ha sido constante. En la segunda semana se espera mantener o mejorar esta velocidad para completar las historias restantes y cerrar el sprint con éxito.
 - [Velocity Chart](https://drive.google.com/file/d/1hfx68o-EPjdA4hLpkRNeyJfHqbPJ8WR0/view?usp=sharing)
 
 ## Value chart
