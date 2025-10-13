@@ -90,6 +90,7 @@ En la Semana 1 se observa que el equipo tenía planeados 20 puntos de historia y
 - [Velocity Chart](https://drive.google.com/file/d/1PfF6P6FE0H-TF3b6-j2RpgpNCWuW-2TY/view?usp=sharing)
 
 ## Value chart
+Este gráfico representa el progreso acumulado en la entrega de valor a lo largo de las semanas del proyecto. Durante la Semana 1, se registra un avance inicial con un 9% de valor entregado, marcado por un punto en el gráfico.
 - [Value Chart](https://drive.google.com/file/d/1PhcucQxyJ5Wk7v6TCgOjqay3t_pTYSeb/view?usp=sharing)
 
 ---
