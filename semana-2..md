@@ -100,4 +100,4 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Video de presentación y evidencias](pendiente)
 
 # Retrospectiva Sprint 1
-- [Video de presentación y evidencias](pendiente)
+- [Video de presentación y evidencias](https://miro.com/app/board/uXjVJ4eBaXA=/?share_link_id=761431861936)
