@@ -99,5 +99,5 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 # Video Demo
 - [Video de presentación y evidencias](pendiente)
 
-# Video Retrospectiva
+# Retrospectiva Sprint 1
 - [Video de presentación y evidencias](pendiente)
