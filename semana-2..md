@@ -78,7 +78,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 ---
 # Evidencias de avance semanal
-- [Medisupply WEB](pendiente)
+- [Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
 
 ## Burndown chart
 
