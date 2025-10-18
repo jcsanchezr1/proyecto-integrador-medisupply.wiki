@@ -95,3 +95,9 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 # Video con evidencias
 - [Video de presentación y evidencias](pendiente)
+
+# Video Demo
+- [Video de presentación y evidencias](pendiente)
+
+# Video Retrospectiva
+- [Video de presentación y evidencias](pendiente)
