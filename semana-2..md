@@ -96,6 +96,7 @@ El equipo mantuvo un ritmo constante y logró completar todos los puntos planifi
 
 
 ## Value chart
+Este gráfico representa el progreso acumulado en la entrega de valor a lo largo de las semanas del proyecto. Durante la Semana 1, se registra un avance inicial con un 9% de valor entregado, marcado por un punto en el gráfico. En la Semana 2, el equipo alcanza un 27% de valor acumulado, reflejando un incremento significativo en la contribución al proyecto. La línea que conecta ambos puntos evidencia una tendencia positiva en la entrega continua de valo
 - [Value Chart](https://drive.google.com/file/d/1-dROWARPMAxsZL7b_Skv6nV7X50dmawi/view?usp=sharing)
 
 
