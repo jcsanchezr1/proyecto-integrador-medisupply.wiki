@@ -92,7 +92,7 @@ Los períodos del 11-13 de octubre y 18-19 de octubre corresponden a días labor
 Durante la semana 1 del sprint, el equipo se comprometió inicialmente con 20 puntos de historia, de los cuales logró completar 15. Al finalizar esa semana, se identificaron 5 puntos adicionales que debían ser abordados, por lo que se ajustó la planificación de la semana 2 para incluirlos junto con los 16 puntos restantes. Esto elevó el compromiso total de la segunda semana a 21 puntos.
 
 El equipo mantuvo un ritmo constante y logró completar todos los puntos planificados, cerrando la semana 2 con una ejecución del 100%. Este resultado refleja una excelente capacidad de adaptación, planificación y entrega, consolidando una tendencia positiva en la velocidad del equipo.
-- [Velocity Chart](https://drive.google.com/file/d/1o4Sp1M_HmBtWo4QdylNySqf_yjhAd3fe/view?usp=sharing)
+- [Velocity Chart](https://drive.google.com/file/d/18vSayUo6fDZq818qct_KgygQ9oWNpaDf/view?usp=sharing)
 
 
 ## Value chart
