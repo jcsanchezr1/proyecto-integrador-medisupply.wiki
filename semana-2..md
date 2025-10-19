@@ -96,7 +96,7 @@ El equipo mantuvo un ritmo constante y logró completar todos los puntos planifi
 
 
 ## Value chart
-
+- [Value Chart](https://drive.google.com/file/d/1-dROWARPMAxsZL7b_Skv6nV7X50dmawi/view?usp=sharing)
 
 
 ---
