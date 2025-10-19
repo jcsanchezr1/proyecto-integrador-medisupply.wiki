@@ -85,8 +85,8 @@ El Burndown Chart del sprint muestra que el equipo inició con 31 puntos de hist
 El trabajo efectivo comenzó el 10 de octubre, donde se observa una primera reducción significativa con la finalización de PIM-4 (3 puntos). A partir de ese momento, el equipo mantuvo un ritmo constante y sostenido de cierre de tareas, completando sucesivamente todas las historias de usuario a lo largo de la semana. La tendencia descendente de la línea roja se mantuvo estable, reflejando un avance continuo sin bloqueos importantes.
 Los períodos del 11-13 de octubre y 18-19 de octubre corresponden a días laborables, donde no hubo actividad en el sprint. A pesar del incremento inicial del alcance, el equipo logró finalizar exitosamente el sprint el 19 de octubre a las 12:19 PM, completando todas las 8 historias de usuario y alcanzando 0 puntos pendientes. Este resultado demuestra una excelente planificación, coordinación y capacidad de ejecución del equipo, cumpliendo con el 100% del compromiso del sprint.
 
-- [BurndownChart - Primera parte](https://drive.google.com/file/d/1UQDV3VzqfdwSWejZkm_aopzKb-ZWQCNR/view?usp=sharing)
-- [BurndownChart - Segunda parte](https://drive.google.com/file/d/16xEM-ajaP18S5GojmI5B-IQ-ZqcZP3i6/view?usp=sharing)
+- [BurndownChart - Primera parte](https://drive.google.com/file/d/16xEM-ajaP18S5GojmI5B-IQ-ZqcZP3i6/view?usp=sharing)
+- [BurndownChart - Segunda parte](https://drive.google.com/file/d/1UQDV3VzqfdwSWejZkm_aopzKb-ZWQCNR/view?usp=sharing)
 
 ## Velocity chart
 
