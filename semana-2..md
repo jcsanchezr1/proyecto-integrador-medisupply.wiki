@@ -114,7 +114,7 @@ Este gráfico muestra el avance del equipo en el release actual. Partimos con un
 ---
 
 # Video con evidencias
-- [Video de presentación y evidencias](pendiente)
+- [Video de presentación y evidencias](https://voicethread.com/myvoice/thread/31801578)
 
 # Video Demo
 - [Video demo](pendiente)
