@@ -15,7 +15,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 
 ### Web
-- [Documento Ejecucion CI/CD evidencia Web](https://1drv.ms/b/c/1b5b56004214073a/EVipl0QxWrFPpUCk0iIjYGABNPu1m-rY9GTp0051mwBkZw?e=31DLaQ)
+- [Documento Ejecucion CI/CD evidencia Web](https://1drv.ms/b/c/1b5b56004214073a/EVipl0QxWrFPpUCk0iIjYGABL6P-PImFe_Nde1pY_PJbFw?e=QmNqSE)
 - [Pipeline Web](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/actions)
 
 ### Móvil
