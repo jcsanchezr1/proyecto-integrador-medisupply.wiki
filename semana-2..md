@@ -104,9 +104,7 @@ Este gráfico muestra el avance del equipo en el release actual. Partimos con un
 - [Release Burndown chart](https://drive.google.com/file/d/16k1Glplj4NYBxNnO5Ukpw66wo0gQ4DkU/view?usp=sharing)
 
 ## Code coverage
-- [Codecoverage](https://1drv.ms/b/c/1b5b56004214073a/ETCIj7nZpn1EjHBA2W7x3p4BNLcVIdO2FcrA5c8K2ivrkA?e=cxBgto)
-
-
+- [Codecoverage](https://drive.google.com/file/d/1-1XZA8Tg934Cdzqw_2rwdGyUjfedFdUM/view?usp=sharing)
 
 ---
 
