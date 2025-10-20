@@ -122,4 +122,7 @@ Este gráfico muestra el avance del equipo en el release actual. Partimos con un
 - [Video demo](pendiente)
 
 # Retrospectiva Sprint 1
-- [Miro](https://miro.com/app/board/uXjVJ4eBaXA=/?share_link_id=761431861936)
+- [Miro](https://miro.com/app/board/uXjVJ4eBaXA=/?share_link_id=380818947074)
+
+<img width="1383" height="839" alt="image" src="https://github.com/user-attachments/assets/27bb423f-144b-461e-a7e1-2ea97a906d99" />
+
