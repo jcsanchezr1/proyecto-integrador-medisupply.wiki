@@ -15,7 +15,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 
 ### Web
-- [Documento Ejecucion CI/CD evidencia Web](https://1drv.ms/b/c/1b5b56004214073a/EVipl0QxWrFPpUCk0iIjYGABL6P-PImFe_Nde1pY_PJbFw?e=QmNqSE)
+- [Documento Ejecucion CI/CD evidencia Web](https://drive.google.com/file/d/1HJDrjezeH2FFZS-bntoOx_MrdRvEcH5q/view?usp=sharing)
 - [Pipeline Web](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/actions)
 
 ### Móvil
@@ -57,7 +57,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Flujo de trabajo y estrategia de versionamiento Backend](https://drive.google.com/file/d/1pjDSiWZ-mCB9mvG3coGW2pMkFB-fa7cy/view?usp=sharing)
 
 ### Web
-- [Flujo de trabajo y estrategia de versionamiento Web](https://1drv.ms/b/c/1b5b56004214073a/ESqQ13zF6MdGqGiCpLgHOIIBdzwLtztTmhCHTSreE2haeQ?e=SNWSC8)
+- [Flujo de trabajo y estrategia de versionamiento Web](https://drive.google.com/file/d/1ntQGRNTGw9PTsudFNq1GzdhkWmDtE4tV/view?usp=sharing)
 
 ### Móvil
 - [Flujo de trabajo y estrategia de versionamiento Móvil](https://drive.google.com/file/d/1FrLxJWq3EX9bIyUBdgFOFlfTBXZcDM3A/view?usp=sharing)
@@ -70,7 +70,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Evidencias de pruebas unitarias y de API Backend](https://drive.google.com/file/d/1IikRvFxAjnhY_eVHu5IhJpSehP3J-uwe/view?usp=sharing)
 
 ### Web
-- [Evidencias de pruebas Web](https://1drv.ms/b/c/1b5b56004214073a/EQ255l-TfmNBpfTqMi_8UMEBQgt_XaxYKO_Pg3kzt0freQ?e=tG7ry6)
+- [Evidencias de pruebas Web](https://drive.google.com/file/d/1HJDrjezeH2FFZS-bntoOx_MrdRvEcH5q/view?usp=sharing)
 
 
 ### Móvil
