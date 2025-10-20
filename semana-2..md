@@ -70,7 +70,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Evidencias de pruebas unitarias y de API Backend](https://drive.google.com/file/d/1IikRvFxAjnhY_eVHu5IhJpSehP3J-uwe/view?usp=sharing)
 
 ### Web
-- [Evidencias de pruebas Web](https://drive.google.com/file/d/1HJDrjezeH2FFZS-bntoOx_MrdRvEcH5q/view?usp=sharing)
+- [Evidencias de pruebas Web](https://drive.google.com/file/d/1DjEtumYnhMe0wWqi3Kg-SdaLhGoEiS84/view?usp=sharing)
 
 
 ### Móvil
