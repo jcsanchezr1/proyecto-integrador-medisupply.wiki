@@ -101,7 +101,7 @@ Este gráfico representa el progreso acumulado en la entrega de valor a lo largo
 
 ## Release Burndown chart
 Este gráfico muestra el avance del equipo en el release actual. Partimos con un total de 124 puntos de historia. Al finalizar el Sprint 1, se completaron 36 puntos, lo que deja 88 pendientes. Los sprints 2 y 3 aún no han comenzado, pero se incluyen en el eje para visualizar el alcance completo del release. La línea refleja el descenso en trabajo pendiente tras el primer sprint.
-- [Release Burndown chart](https://drive.google.com/file/d/1bEtmuuP3_tRCtQxFN8ocrTsWsVQr5bNB/view?usp=sharing)
+- [Release Burndown chart](https://drive.google.com/file/d/16k1Glplj4NYBxNnO5Ukpw66wo0gQ4DkU/view?usp=sharing)
 
 ## Code coverage
 - [Codecoverage](https://1drv.ms/b/c/1b5b56004214073a/ETCIj7nZpn1EjHBA2W7x3p4BNLcVIdO2FcrA5c8K2ivrkA?e=cxBgto)
