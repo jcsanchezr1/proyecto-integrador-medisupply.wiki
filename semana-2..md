@@ -117,7 +117,7 @@ Este gráfico muestra el avance del equipo en el release actual. Partimos con un
 - [Video de presentación y evidencias](https://voicethread.com/myvoice/thread/31801578)
 
 # Video Demo
-- [Video demo](pendiente)
+- [Video demo](https://voicethread.com/myvoice/thread/31801838)
 
 # Retrospectiva Sprint 1
 - [Miro](https://miro.com/app/board/uXjVJ4eBaXA=/?share_link_id=380818947074)
