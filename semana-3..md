@@ -9,10 +9,10 @@
 - [Pipeline GitHub Action proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/actions)
 - [Pipeline GitHub Action proyecto inventarios](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/actions)
 - [Pipeline GitHub Action proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/actions)
+- [Pipeline GitHub Action proyecto inventarios-procesador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-procesador-backend/actions) (Nuevo)
 
 Nota: Se relaciona proyecto de los scripts de la infraestructura del backend. 
 - [Proyecto Infraestructura](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-infraestructura)
-
 
 ### Web
 - [Documento Ejecucion CI/CD evidencia Web](https://drive.google.com/file/d/1HJDrjezeH2FFZS-bntoOx_MrdRvEcH5q/view?usp=sharing)
@@ -38,6 +38,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Evidencias de commits proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/commits/develop/)
 - [Evidencias de commits proyecto inventarios](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/commits/develop/)
 - [Evidencias de commits proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/commits/develop/)
+- [Evidencias de commits proyecto inventarios-procesador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-procesador-backend/commits/develop) (Nuevo)
 
 
 ### Web
@@ -115,12 +116,4 @@ Este gráfico muestra el avance del equipo en el release actual. Partimos con un
 
 # Video con evidencias
 - [Video de presentación y evidencias](https://voicethread.com/myvoice/thread/31801578)
-
-# Video Demo
-- [Video demo](https://voicethread.com/myvoice/thread/31801838)
-
-# Retrospectiva Sprint 1
-- [Miro](https://miro.com/app/board/uXjVJ4eBaXA=/?share_link_id=380818947074)
-
-<img alt="image" src="https://github.com/user-attachments/assets/27bb423f-144b-461e-a7e1-2ea97a906d99" />
 
