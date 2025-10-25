@@ -91,10 +91,10 @@ Quedan 19 puntos y 4 historias por cerrar en la segunda semana. Si mantenemos es
 - [BurndownChart - Segunda parte](https://drive.google.com/file/d/1eMtSSu-p3cd3uC3ob5CrFcTRX7M_RpoV/view?usp=sharing)
 
 ## Velocity chart
-Durante la semana 1 del sprint, el equipo se comprometió inicialmente con 20 puntos de historia, de los cuales logró completar 15. Al finalizar esa semana, se identificaron 5 puntos adicionales que debían ser abordados, por lo que se ajustó la planificación de la semana 2 para incluirlos junto con los 16 puntos restantes. Esto elevó el compromiso total de la segunda semana a 21 puntos.
+Durante la semana 3 se evidenció un desempeño bueno del equipo, ya que el trabajo planeado (19 puntos) se completó en su totalidad. Esto refleja una planificación más ajustada a la capacidad real y una ejecución eficiente de las tareas. A diferencia de la primera semana, donde hubo una ligera diferencia entre lo planeado y lo completado, en esta etapa se nota una mejora tanto en la estimación como en la gestión del trabajo.
 
-El equipo mantuvo un ritmo constante y logró completar todos los puntos planificados, cerrando la semana 2 con una ejecución del 100%. Este resultado refleja una excelente capacidad de adaptación, planificación y entrega, consolidando una tendencia positiva en la velocidad del equipo.
-- [Velocity Chart](https://drive.google.com/file/d/18vSayUo6fDZq818qct_KgygQ9oWNpaDf/view?usp=sharing)
+Este resultado sugiere que el equipo logró estabilizar su ritmo de trabajo, aprovechando mejor la experiencia adquirida en las semanas anteriores.
+- [Velocity Chart](https://drive.google.com/file/d/1ccF9iGZrBXsbGTi5igDU4NM89fuXOoW_/view?usp=sharing)
 
 
 ## Value chart
@@ -102,10 +102,6 @@ Durante la semana 3 se evidenció un desempeño bueno del equipo, ya que el trab
 
 Este resultado sugiere que el equipo logró estabilizar su ritmo de trabajo, aprovechando mejor la experiencia adquirida en las semanas anteriores. 
 - [Value Chart](https://drive.google.com/file/d/1ccF9iGZrBXsbGTi5igDU4NM89fuXOoW_/view?usp=sharing)
-
-## Release Burndown chart
-Este gráfico muestra el avance del equipo en el release actual. Partimos con un total de 124 puntos de historia. Al finalizar el Sprint 1, se completaron 36 puntos, lo que deja 88 pendientes. Los sprints 2 y 3 aún no han comenzado, pero se incluyen en el eje para visualizar el alcance completo del release. La línea refleja el descenso en trabajo pendiente tras el primer sprint.
-- [Release Burndown chart](https://drive.google.com/file/d/16k1Glplj4NYBxNnO5Ukpw66wo0gQ4DkU/view?usp=sharing)
 
 ## Code coverage chart
 - [Code coverage chart](https://drive.google.com/file/d/1-1XZA8Tg934Cdzqw_2rwdGyUjfedFdUM/view?usp=sharing)
