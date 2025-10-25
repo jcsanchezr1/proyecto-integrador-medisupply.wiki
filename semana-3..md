@@ -102,8 +102,6 @@ Este gráfico muestra el progreso acumulado en la entrega de valor a lo largo de
 
 - [Value Chart](https://drive.google.com/file/d/19c20Tcgq85CSEsE91b5XXMgGyQFOJedP/view?usp=sharing)
 
-## Code coverage chart
-- [Code coverage chart](https://drive.google.com/file/d/1-1XZA8Tg934Cdzqw_2rwdGyUjfedFdUM/view?usp=sharing)
 
 ---
 
@@ -113,5 +111,5 @@ Este gráfico muestra el progreso acumulado en la entrega de valor a lo largo de
 ---
 
 # Video con evidencias
-- [Video de presentación y evidencias](https://voicethread.com/myvoice/thread/31801578)
+- [Video de presentación y evidencias]()
 
