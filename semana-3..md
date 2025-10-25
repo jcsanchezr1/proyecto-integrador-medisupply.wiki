@@ -3,7 +3,7 @@
 ## Parametrización de integración continua / despliegue continuo 
 
 ### Backend
-- [Documento Ejecucion CI/CD evidencia Backend](https://drive.google.com/file/d/18rkhPp6_9YY14x_iz2o0O1VJqeJ_AUpS/view?usp=sharing)
+- [Documento Ejecución CI/CD evidencia Backend](https://drive.google.com/file/d/18rkhPp6_9YY14x_iz2o0O1VJqeJ_AUpS/view?usp=sharing)
 - [Pipeline GitHub Action proyecto autorizador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autorizador-backend/actions)
 - [Pipeline GitHub Action proyecto autenticador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autenticador-backend/actions)
 - [Pipeline GitHub Action proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/actions)
@@ -15,11 +15,11 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Proyecto Infraestructura](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-infraestructura)
 
 ### Web
-- [Documento Ejecucion CI/CD evidencia Web](https://drive.google.com/file/d/1HJDrjezeH2FFZS-bntoOx_MrdRvEcH5q/view?usp=sharing)
+- [Documento Ejecución CI/CD evidencia Web](https://drive.google.com/file/d/1HJDrjezeH2FFZS-bntoOx_MrdRvEcH5q/view?usp=sharing)
 - [Pipeline Web](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/actions)
 
 ### Móvil
-- [Documento Ejecucion CI evidencia App Móvil](https://drive.google.com/file/d/1PQtxKq1BVFTIft0f35BN5PlD7lNfOzWQ/view?usp=sharing)
+- [Documento Ejecución CI evidencia App Móvil](https://drive.google.com/file/d/1jcHt21n3bwXsYi_IZm5sxo07H1YNpcd7/view?usp=sharing)
 - [Pipeline CI Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/actions/workflows/ci.yml)
 - [Pipeline Release Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/actions/workflows/release.yml)
 
