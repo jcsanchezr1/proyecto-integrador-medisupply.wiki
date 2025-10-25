@@ -98,8 +98,10 @@ El equipo mantuvo un ritmo constante y logró completar todos los puntos planifi
 
 
 ## Value chart
-Este gráfico representa el progreso acumulado en la entrega de valor a lo largo de las semanas del proyecto. Durante la Semana 1, se registra un avance inicial con un 9% de valor entregado, marcado por un punto en el gráfico. En la Semana 2, el equipo alcanza un 27% de valor acumulado, reflejando un incremento significativo en la contribución al proyecto. La línea que conecta ambos puntos evidencia una tendencia positiva en la entrega continua de valo
-- [Value Chart](https://drive.google.com/file/d/1-dROWARPMAxsZL7b_Skv6nV7X50dmawi/view?usp=sharing)
+Durante la semana 3 se evidenció un desempeño bueno del equipo, ya que el trabajo planeado (19 puntos) se completó en su totalidad. Esto refleja una planificación más ajustada a la capacidad real y una ejecución eficiente de las tareas. A diferencia de la primera semana, donde hubo una ligera diferencia entre lo planeado y lo completado, en esta etapa se nota una mejora tanto en la estimación como en la gestión del trabajo.
+
+Este resultado sugiere que el equipo logró estabilizar su ritmo de trabajo, aprovechando mejor la experiencia adquirida en las semanas anteriores. 
+- [Value Chart](https://drive.google.com/file/d/1ccF9iGZrBXsbGTi5igDU4NM89fuXOoW_/view?usp=sharing)
 
 ## Release Burndown chart
 Este gráfico muestra el avance del equipo en el release actual. Partimos con un total de 124 puntos de historia. Al finalizar el Sprint 1, se completaron 36 puntos, lo que deja 88 pendientes. Los sprints 2 y 3 aún no han comenzado, pero se incluyen en el eje para visualizar el alcance completo del release. La línea refleja el descenso en trabajo pendiente tras el primer sprint.
