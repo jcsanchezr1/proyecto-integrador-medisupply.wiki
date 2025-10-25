@@ -82,9 +82,10 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
 
 ## Burndown chart
-El Burndown Chart del sprint muestra que el equipo inició con 31 puntos de historia el 6 de octubre. Durante el mismo día, se registraron cambios de alcance que incorporaron dos nuevas historias (PIM-6 y PIM-4) con sus estimaciones, incrementando el total a 36 puntos de historia.
-El trabajo efectivo comenzó el 10 de octubre, donde se observa una primera reducción significativa con la finalización de PIM-4 (3 puntos). A partir de ese momento, el equipo mantuvo un ritmo constante y sostenido de cierre de tareas, completando sucesivamente todas las historias de usuario a lo largo de la semana. La tendencia descendente de la línea roja se mantuvo estable, reflejando un avance continuo sin bloqueos importantes.
-Los períodos del 11-13 de octubre y 18-19 de octubre corresponden a días laborables, donde no hubo actividad en el sprint. A pesar del incremento inicial del alcance, el equipo logró finalizar exitosamente el sprint el 19 de octubre a las 12:19 PM, completando todas las 8 historias de usuario y alcanzando 0 puntos pendientes. Este resultado demuestra una excelente planificación, coordinación y capacidad de ejecución del equipo, cumpliendo con el 100% del compromiso del sprint.
+Mirando el Burndown Chart del Sprint 2, arrancamos con 38 puntos de historia el 20 de octubre. Las primeras jornadas fueron de organización y arranque, con la línea manteniéndose plana hasta que empezamos a cerrar historias.
+El 23 de octubre completamos PIM-32 (3 puntos), y a partir de ahí el ritmo se aceleró bastante. El 24 cerramos PIM-56 (5 puntos), y el 25 logramos finalizar dos historias más: PIM-19 (8 puntos) y PIM-65 (3 puntos).
+Al finalizar la primera semana llevamos 4 de las 8 historias completadas, quemando 19 puntos de los 38 totales. La línea roja está por debajo de la guideline, lo que significa que vamos adelante del ritmo esperado. Esto es un buen indicador de que el equipo está trabajando de manera coordinada y manteniendo un flujo constante.
+Quedan 19 puntos y 4 historias por cerrar en la segunda semana. Si mantenemos este mismo ritmo de trabajo, estamos en buena posición para cumplir con el compromiso del sprint sin mayores inconvenientes.
 
 - [BurndownChart - Primera parte](https://drive.google.com/file/d/1YN5x6cfxMtt-oyiWI9CMwYlbSD9fyyPe/view?usp=sharing)
 - [BurndownChart - Segunda parte](https://drive.google.com/file/d/1eMtSSu-p3cd3uC3ob5CrFcTRX7M_RpoV/view?usp=sharing)
