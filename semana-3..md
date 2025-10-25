@@ -98,10 +98,9 @@ Este resultado sugiere que el equipo logró estabilizar su ritmo de trabajo, apr
 
 
 ## Value chart
-Durante la semana 3 se evidenció un desempeño bueno del equipo, ya que el trabajo planeado (19 puntos) se completó en su totalidad. Esto refleja una planificación más ajustada a la capacidad real y una ejecución eficiente de las tareas. A diferencia de la primera semana, donde hubo una ligera diferencia entre lo planeado y lo completado, en esta etapa se nota una mejora tanto en la estimación como en la gestión del trabajo.
+Este gráfico muestra el progreso acumulado en la entrega de valor a lo largo de las semanas del proyecto. En la Semana 1, se alcanzó un 9% de valor entregado, marcando el inicio del avance en las actividades planificadas. Durante la Semana 2, el valor acumulado aumentó al 27%, evidenciando una mejora constante en el desempeño del equipo. Finalmente, en la Semana 3, se logró un 48% de valor entregado, reflejando un crecimiento sostenido y una tendencia positiva en la entrega continua de resultados del proyecto.
 
-Este resultado sugiere que el equipo logró estabilizar su ritmo de trabajo, aprovechando mejor la experiencia adquirida en las semanas anteriores. 
-- [Value Chart](https://drive.google.com/file/d/1ccF9iGZrBXsbGTi5igDU4NM89fuXOoW_/view?usp=sharing)
+- [Value Chart](https://drive.google.com/file/d/19c20Tcgq85CSEsE91b5XXMgGyQFOJedP/view?usp=sharing)
 
 ## Code coverage chart
 - [Code coverage chart](https://drive.google.com/file/d/1-1XZA8Tg934Cdzqw_2rwdGyUjfedFdUM/view?usp=sharing)
