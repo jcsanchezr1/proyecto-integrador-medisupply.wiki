@@ -94,7 +94,7 @@ Quedan 19 puntos y 4 historias por cerrar en la segunda semana. Si mantenemos es
 Durante la semana 3 se evidenció un desempeño bueno del equipo, ya que el trabajo planeado (19 puntos) se completó en su totalidad. Esto refleja una planificación más ajustada a la capacidad real y una ejecución eficiente de las tareas. A diferencia de la primera semana, donde hubo una ligera diferencia entre lo planeado y lo completado, en esta etapa se nota una mejora tanto en la estimación como en la gestión del trabajo.
 
 Este resultado sugiere que el equipo logró estabilizar su ritmo de trabajo, aprovechando mejor la experiencia adquirida en las semanas anteriores.
-- [Velocity Chart](https://drive.google.com/file/d/1ccF9iGZrBXsbGTi5igDU4NM89fuXOoW_/view?usp=sharing)
+- [Velocity Chart](https://drive.google.com/file/d/1W-TbYqBJLZr3E1PXB5ZEoGHj2CFSUR5C/view?usp=sharing)
 
 
 ## Value chart
