@@ -1,0 +1,121 @@
+# Configuración del ambiente de trabajo DevOps
+
+## Parametrización de integración continua / despliegue continuo 
+
+### Backend
+- [Documento Ejecución CI/CD evidencia Backend](https://drive.google.com/file/d/18rkhPp6_9YY14x_iz2o0O1VJqeJ_AUpS/view?usp=sharing)
+- [Pipeline GitHub Action proyecto autorizador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autorizador-backend/actions)
+- [Pipeline GitHub Action proyecto autenticador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autenticador-backend/actions)
+- [Pipeline GitHub Action proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/actions)
+- [Pipeline GitHub Action proyecto inventarios](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/actions)
+- [Pipeline GitHub Action proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/actions)
+- [Pipeline GitHub Action proyecto inventarios-procesador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-procesador-backend/actions) (Nuevo)
+
+Nota: Se relaciona proyecto de los scripts de la infraestructura del backend. 
+- [Proyecto Infraestructura](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-infraestructura)
+
+
+### Web
+- [Documento Ejecución CI/CD evidencia Web](https://drive.google.com/file/d/1HJDrjezeH2FFZS-bntoOx_MrdRvEcH5q/view?usp=sharing)
+- [Pipeline Web](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/actions)
+
+### Móvil
+- [Documento Ejecución CI evidencia App Móvil](https://drive.google.com/file/d/1xq7ZLDvxFoxN8X20gYrUppKAf2eAaNHk/view?usp=sharing)
+- [Pipeline CI Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/actions/workflows/ci.yml)
+- [Pipeline Release Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/actions/workflows/release.yml)
+
+---
+
+## Sprint Backlog y asignación por integrante
+- [Sprint Backlog en Jira](https://misw4201-202414-grupo13.atlassian.net/jira/software/c/projects/PIM/boards/3/backlog)
+
+---
+
+## Commits / Pull Request
+
+### Backend
+- [Evidencias de commits proyecto autorizador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autorizador-backend/commits/main/)
+- [Evidencias de commits proyecto autenticador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autenticador-backend/commits/main/)
+- [Evidencias de commits proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/commits/develop/)
+- [Evidencias de commits proyecto inventarios](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/commits/develop/)
+- [Evidencias de commits proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/commits/develop/)
+- [Evidencias de commits proyecto inventarios-procesador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-procesador-backend/commits/develop) (Nuevo)
+
+
+### Web
+- [Evidencias de commits](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/commits/main/)
+- [Evidencias de PRs](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/pulls?q=is%3Apr+is%3Aclosed)
+
+
+### Móvil
+- [Evidencias de commits Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/commits/main/)
+
+---
+
+## Flujo de trabajo y estrategia de versionamiento 
+
+### Backend
+
+- [Flujo de trabajo y estrategia de versionamiento Backend](https://drive.google.com/file/d/12-fFksAXL8cPuQqL2futt4jWSlu9KlDL/view?usp=sharing)
+
+### Web
+- [Flujo de trabajo y estrategia de versionamiento Web](https://drive.google.com/file/d/1ntQGRNTGw9PTsudFNq1GzdhkWmDtE4tV/view?usp=sharing)
+
+### Móvil
+- [Flujo de trabajo y estrategia de versionamiento Móvil](https://drive.google.com/file/d/1FrLxJWq3EX9bIyUBdgFOFlfTBXZcDM3A/view?usp=sharing)
+
+---
+
+## Ejecución de pruebas
+
+### Backend
+- [Evidencias de pruebas unitarias y de API Backend](https://drive.google.com/file/d/1VFgrpBjaEfePKc-AQXlhqp9jDaFyGg3g/view?usp=sharing)
+
+### Web
+- [Evidencias de pruebas Web](https://1drv.ms/b/c/1b5b56004214073a/EWZ1iz-zuWpIu5_eTnOwUKEBXgF0KmwH8LoLVvec2jmxGA?e=OrRkFb)
+
+
+### Móvil
+- [Evidencias de pruebas Móvil](https://drive.google.com/file/d/1yeplHKYLqmQqO_CM2QeYNglY7ypMBKEh/view?usp=sharing)
+
+---
+# Evidencias de avance semanal
+- [Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
+
+## Burndown chart
+
+
+- [BurndownChart - Primera parte]()
+- [BurndownChart - Segunda parte]()
+
+## Velocity chart
+
+- [Velocity Chart]()
+
+
+## Value chart
+- [Value Chart]()
+
+## Release Burndown chart
+
+
+## Code coverage chart
+- [Code coverage chart]()
+
+---
+
+# Tablero del Proyecto
+- [Tablero del Proyecto](https://github.com/users/jcsanchezr1/projects/7/views/1)
+
+---
+
+# Video con evidencias
+- [Video de presentación y evidencias]()
+
+# Video Demo
+- [Video demo]()
+
+# Retrospectiva Sprint 2
+- [Miro]()
+
+
