@@ -118,6 +118,6 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Video demo]()
 
 # Retrospectiva Sprint 2
-- [Miro]()
+- [Miro](https://miro.com/app/board/uXjVJx4tvBE=/)
 
 
