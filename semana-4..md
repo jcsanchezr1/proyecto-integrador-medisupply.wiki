@@ -106,7 +106,7 @@ Este gráfico muestra el avance del equipo en el release actual. Partimos con un
 
 
 ## Code coverage chart
-- [Code coverage chart]()
+- [Code coverage chart](https://drive.google.com/file/d/1R6jkujpacGRh-Wrv-SH1WlPHaQCWNMQs/view?usp=sharing)
 
 ---
 
