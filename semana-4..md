@@ -87,12 +87,12 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 ## Burndown chart
 
 
-- [BurndownChart - Primera parte]()
-- [BurndownChart - Segunda parte]()
+- [BurndownChart - Primera parte](https://drive.google.com/file/d/19z6x4I3a4JzgvzDkiG1OU_cvb0Z-IOOu/view?usp=sharing)
+- [BurndownChart - Segunda parte](https://drive.google.com/file/d/1Kbn8KwBBbJhzRPUQUuBmAh0eg0_gFu3b/view?usp=sharing)
 
 ## Velocity chart
 
-- [Velocity Chart]()
+- [Velocity Chart](https://drive.google.com/file/d/107m0DHBiDi5A6PtJQzvCsYSQl341a1jp/view?usp=sharing)
 
 
 ## Value chart
