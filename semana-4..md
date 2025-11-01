@@ -96,7 +96,9 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 
 ## Value chart
-- [Value Chart]()
+Este gráfico muestra el progreso acumulado en la entrega de valor a lo largo de las semanas del proyecto. En la Semana 1, se alcanzó un 9% de valor entregado, marcando el inicio del avance en las actividades planificadas. Durante la Semana 2, el valor acumulado aumentó al 27%, reflejando una mejora constante en el desempeño del equipo. En la Semana 3, se logró un 48%, consolidando una tendencia positiva en la entrega continua de resultados. Finalmente, en la Semana 4, el valor entregado alcanzó el 65%, evidenciando un progreso sostenido y un ritmo de avance favorable hacia los objetivos del proyecto.
+
+- [Value Chart](https://drive.google.com/file/d/1ir8Q5ghwy4SgGlb9Ei7T3daR0Qf19O9e/view?usp=sharing)
 
 ## Release Burndown chart
 
