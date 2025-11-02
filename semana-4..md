@@ -125,5 +125,6 @@ Este gráfico muestra el avance del equipo en el release actual. Partimos con un
 
 # Retrospectiva Sprint 2
 - [Miro](https://miro.com/app/board/uXjVJx4tvBE=/)
+<img alt="image" src="https://github.com/user-attachments/assets/545f94ae-7ee1-49c9-816d-65094ebe619f" />
 
 
