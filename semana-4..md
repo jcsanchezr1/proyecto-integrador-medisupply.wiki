@@ -118,10 +118,10 @@ Este gráfico muestra el avance del equipo en el release actual. Partimos con un
 ---
 
 # Video con evidencias
-- [Video de presentación y evidencias]()
+- [Video de presentación y evidencias](https://voicethread.com/myvoice/thread/31859315/180346953)
 
 # Video Demo
-- [Video demo]()
+- [Video demo](https://voicethread.com/myvoice/thread/31859335/180347084)
 
 # Retrospectiva Sprint 2
 - [Miro](https://miro.com/app/board/uXjVJx4tvBE=/)
