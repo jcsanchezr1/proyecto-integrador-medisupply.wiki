@@ -11,7 +11,7 @@
 - [Pipeline GitHub Action proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/actions)
 - [Pipeline GitHub Action proyecto inventarios-procesador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-procesador-backend/actions)
 - [Pipeline GitHub Action proyecto plan-ventas](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-plan-ventas-backend/actions)
-- [Pipeline GitHub Action proyecto logistica](- [Pipeline GitHub Action proyecto plan-ventas](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-plan-ventas-backend/actions) (Nuevo)
+- [Pipeline GitHub Action proyecto logistica](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-logistica-backend/actions) (Nuevo)
 
 Nota: Se relaciona proyecto de los scripts de la infraestructura del backend. 
 - [Proyecto Infraestructura](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-infraestructura)
