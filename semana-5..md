@@ -41,7 +41,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Evidencias de commits proyecto proveedores](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/commits/develop/)
 - [Evidencias de commits proyecto inventarios](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/commits/develop/)
 - [Evidencias de commits proyecto pedidos](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/commits/develop/)
-- [Evidencias de commits proyecto inventarios-procesador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-procesador-backend/commits/develop) (Nuevo)
+- [Evidencias de commits proyecto inventarios-procesador](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-procesador-backend/commits/develop)
 - [Evidencias de commits proyecto plan-ventas](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-plan-ventas-backend/commits/develop) (Nuevo)
 
 
