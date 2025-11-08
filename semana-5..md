@@ -92,11 +92,11 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [BurndownChart - Segunda parte](https://drive.google.com/file/d/1Kbn8KwBBbJhzRPUQUuBmAh0eg0_gFu3b/view?usp=sharing)
 
 ## Velocity chart
-Durante la semana 3, el equipo se comprometió con 19 puntos de historia, de los cuales logró completar 19. Todo se cumplió respecto a lo planeado, por lo que la semana 4 el equipo también se comprometió con 19 puntos de historia, que era el esfuerzo restante para completar los 38 puntos comprometidos para el sprint 02.
-
+Durante la semana 3, el equipo se comprometió con 19 puntos de historia, de los cuales logró completar 19. Todo se cumplió respecto a lo planeado, por lo que la semana 4 el equipo también se comprometió con 19 puntos de historia, que era parte del esfuerzo restante para completar los puntos comprometidos para el sprint 02.
 El equipo mantuvo un ritmo constante y logró completar todos los puntos planificados, cerrando la semana 4 con una ejecución del 100%.
+Continuando con este ritmo sostenido, en la semana 5 el equipo se comprometió con 16 puntos de historia y logró completar los 16 puntos planificados, manteniendo una ejecución del 100% y demostrando consistencia en la capacidad de entrega del equipo.
 
-- [Velocity Chart](https://drive.google.com/file/d/107m0DHBiDi5A6PtJQzvCsYSQl341a1jp/view?usp=sharing)
+- [Velocity Chart](https://drive.google.com/file/d/1idtawemIIPunZpxmaMsSkmA38HiFFS7C/view?usp=sharing)
 
 ## Value chart
 Este gráfico muestra el progreso acumulado en la entrega de valor a lo largo de las semanas del proyecto. En la Semana 1, se alcanzó un 9% de valor entregado, marcando el inicio del avance en las actividades planificadas. Durante la Semana 2, el valor acumulado aumentó al 27%, reflejando una mejora constante en el desempeño del equipo. En la Semana 3, se logró un 48%, consolidando una tendencia positiva en la entrega continua de resultados. Finalmente, en la Semana 4, el valor entregado alcanzó el 65%, evidenciando un progreso sostenido y un ritmo de avance favorable hacia los objetivos del proyecto.
