@@ -102,7 +102,7 @@ Continuando con este ritmo sostenido, en la semana 5 el equipo se comprometió c
 ## Value chart
 Este gráfico muestra el progreso acumulado en la entrega de valor a lo largo de las semanas del proyecto. En la Semana 1, se alcanzó un 9% de valor entregado, marcando el inicio del avance en las actividades planificadas. Durante la Semana 2, el valor acumulado aumentó al 27%, reflejando una mejora constante en el desempeño del equipo. En la Semana 3, se logró un 48%, consolidando una tendencia positiva en la entrega continua de resultados. Finalmente, en la Semana 4, el valor entregado alcanzó el 65%, en la semana 5 se suma un 8% de progreso el cual deja el valor entregado en 73% evidenciando un progreso sostenido y un ritmo de avance favorable hacia los objetivos del proyecto.
 
-- [Value Chart](https://1drv.ms/i/c/1b5b56004214073a/EVRvuKnQVSBOnJ4MQchP0nQBgEJCZfOqF6CD_MZrvxwllg?e=dnic6a)
+- [Value Chart](https://1drv.ms/i/c/1b5b56004214073a/EVRvuKnQVSBOnJ4MQchP0nQBgEJCZfOqF6CD_MZrvxwllg?e=XCin5C)
 
 ---
 
