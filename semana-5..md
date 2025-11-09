@@ -86,6 +86,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Medisupply WEB](https://proyecto-integrador-medidupply-32b261732f50.herokuapp.com/login)
 
 ## Burndown chart
+Mirando el Burndown Chart del Sprint 3 - Semana 1, arrancamos con 50 puntos de historia. El 06 de noviembre completamos PIM-54 (8 puntos), y a partir de ahí el ritmo se aceleró bastante. El 08 de noviembre cerramos PIM-39 (8 puntos). Al finalizar la primera semana llevamos 2 de las 10 historias completadas, quemando 16 puntos de los 50 totales. La línea roja está por debajo de la guideline, lo que significa que vamos adelante del ritmo esperado. Esto es un buen indicador de que el equipo está trabajando de manera coordinada y manteniendo un flujo constante. Quedan 34 puntos y 8 historias por cerrar en la segunda y tercera semana. Si mantenemos este mismo ritmo de trabajo, estamos en buena posición para cumplir con el compromiso del sprint sin mayores inconvenientes.
 
 
 - [BurndownChart - Primera parte](https://drive.google.com/file/d/1Ya8QxfeRxErdLJbBe6lvb1VGfAIlJTd4/view?usp=sharing)
