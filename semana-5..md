@@ -88,8 +88,8 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 ## Burndown chart
 
 
-- [BurndownChart - Primera parte](https://drive.google.com/file/d/19z6x4I3a4JzgvzDkiG1OU_cvb0Z-IOOu/view?usp=sharing)
-- [BurndownChart - Segunda parte](https://drive.google.com/file/d/1Kbn8KwBBbJhzRPUQUuBmAh0eg0_gFu3b/view?usp=sharing)
+- [BurndownChart - Primera parte](https://drive.google.com/file/d/1Ya8QxfeRxErdLJbBe6lvb1VGfAIlJTd4/view?usp=sharing)
+- [BurndownChart - Segunda parte](https://drive.google.com/file/d/1QWe94bQ1iaH7Onu-jxDGgLlqZuuGp0v9/view?usp=sharing)
 
 ## Velocity chart
 Durante la semana 3, el equipo se comprometió con 19 puntos de historia, de los cuales logró completar 19. Todo se cumplió respecto a lo planeado, por lo que la semana 4 el equipo también se comprometió con 19 puntos de historia, que era parte del esfuerzo restante para completar los puntos comprometidos para el sprint 02.
