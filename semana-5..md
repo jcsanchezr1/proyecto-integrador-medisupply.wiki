@@ -79,7 +79,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 
 ### Móvil
-- [Evidencias de pruebas Móvil](https://drive.google.com/file/d/10lWg6ZxpjW9mTwX8yTcQDkXRKvU57p3e/view?usp=sharing)
+- [Evidencias de pruebas Móvil](https://drive.google.com/file/d/1g8DR41h6ZpRgLCD3cMPiREJTQvsh_0d3/view?usp=sharing)
 
 ---
 # Evidencias de avance semanal
@@ -112,8 +112,3 @@ Este gráfico muestra el progreso acumulado en la entrega de valor a lo largo de
 
 # Video con evidencias
 - [Video de presentación y evidencias]()
-
-
-
-
-
