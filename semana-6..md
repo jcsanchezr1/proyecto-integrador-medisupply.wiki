@@ -66,7 +66,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Flujo de trabajo y estrategia de versionamiento Web](https://drive.google.com/file/d/1ntQGRNTGw9PTsudFNq1GzdhkWmDtE4tV/view?usp=sharing)
 
 ### Móvil
-- [Flujo de trabajo y estrategia de versionamiento Móvil](https://drive.google.com/file/d/1FrLxJWq3EX9bIyUBdgFOFlfTBXZcDM3A/view?usp=sharing)
+- [Flujo de trabajo y estrategia de versionamiento Móvil](https://drive.google.com/file/d/1WDlvop7_HSqlFgJ1LD1W2fKld6LGkrk-/view?usp=sharing)
 
 ---
 
@@ -80,7 +80,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 
 ### Móvil
-- [Evidencias de pruebas Móvil](https://drive.google.com/file/d/1g8DR41h6ZpRgLCD3cMPiREJTQvsh_0d3/view?usp=sharing)
+- [Evidencias de pruebas Móvil](https://drive.google.com/file/d/1eHG--wuDxm8fY645zMk-6mPvcMak5gOR/view?usp=drive_link)
 
 ---
 # Evidencias de avance semanal
