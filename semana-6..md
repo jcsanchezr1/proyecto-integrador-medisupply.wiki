@@ -89,9 +89,8 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 ## Burndown chart
 Mirando el Burndown Chart del Sprint 3 - Semana 1, arrancamos con 50 puntos de historia. El 06 de noviembre completamos PIM-54 (8 puntos), y a partir de ahí el ritmo se aceleró bastante. El 08 de noviembre cerramos PIM-39 (8 puntos). Al finalizar la primera semana llevamos 2 de las 10 historias completadas, quemando 16 puntos de los 50 totales. La línea roja está por debajo de la guideline, lo que significa que vamos adelante del ritmo esperado. Esto es un buen indicador de que el equipo está trabajando de manera coordinada y manteniendo un flujo constante. Quedan 34 puntos y 8 historias por cerrar en la segunda y tercera semana. Si mantenemos este mismo ritmo de trabajo, estamos en buena posición para cumplir con el compromiso del sprint sin mayores inconvenientes.
 
-
-- [BurndownChart - Primera parte]()
-- [BurndownChart - Segunda parte]()
+- [BurndownChart - Primera parte](https://drive.google.com/file/d/1Q7dm-qFbbo-5SY86PvpkAXVQqfTxvBZi/view?usp=sharing)
+- [BurndownChart - Segunda parte](https://drive.google.com/file/d/1G-dI8dyluqOjDv4korR9E8yizd83ApZR/view?usp=sharing)
 
 ## Velocity chart
 Durante la semana 3, el equipo se comprometió con 19 puntos de historia, de los cuales logró completar 19. Todo se cumplió respecto a lo planeado, por lo que la semana 4 el equipo también se comprometió con 19 puntos de historia, que era parte del esfuerzo restante para completar los puntos comprometidos para el sprint 02.
