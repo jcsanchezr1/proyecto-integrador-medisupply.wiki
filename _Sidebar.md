@@ -18,3 +18,4 @@
 - [Semana 4](semana-4.)
 - [Semana 5](semana-5.)
 - [Semana 6](semana-6.)
+- [Semana 7](semana-7.)
