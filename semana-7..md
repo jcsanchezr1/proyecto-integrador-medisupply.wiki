@@ -101,7 +101,10 @@ En la semana 7, el equipo aumentó el compromiso a 18 puntos de historia y logr�
 - [Value Chart]()
 
 ## Release Burndown chart
-- [Release Burndown chart]()
+Este gráfico muestra el avance del equipo en el release actual. Comenzamos con 124 puntos de historia. Al finalizar el Sprint 1 se completaron 36 puntos, quedando 88 pendientes. En el Sprint 2 se completaron 38 puntos adicionales, dejando 50 puntos para el Sprint 3.
+En el Sprint 3, el equipo completó los 50 puntos restantes, cerrando el release con el trabajo pendiente en cero. La línea muestra el progreso constante a través de los tres sprints y termina en cero, confirmando que se cumplió el compromiso del release.
+
+- [Release Burndown chart](https://drive.google.com/file/d/1Nvyzud857BHBCCgufeKKsELcZgiuV7W6/view?usp=sharing)
 
 
 ## Code coverage chart
