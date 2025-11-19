@@ -100,6 +100,13 @@ En la semana 7, el equipo aument√≥ el compromiso a 18 puntos de historia y logr√
 ## Value chart
 - [Value Chart]()
 
+## Release Burndown chart
+- [Release Burndown chart]()
+
+
+## Code coverage chart
+- [Code coverage chart]()
+
 ---
 
 # Tablero del Proyecto
@@ -109,3 +116,9 @@ En la semana 7, el equipo aument√≥ el compromiso a 18 puntos de historia y logr√
 
 # Video con evidencias
 - [Video de presentaci√≥n y evidencias]()
+
+# Video Demo
+- [Video demo]()
+
+# Retrospectiva Sprint 3
+- [Miro]()
