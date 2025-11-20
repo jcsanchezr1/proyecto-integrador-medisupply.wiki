@@ -74,7 +74,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 ## Ejecución de pruebas
 
 ### Backend
-- [Evidencias de pruebas unitarias y de API Backend](pendiente)
+- [Evidencias de pruebas unitarias y de API Backend](https://drive.google.com/file/d/1gEHDdLb8jsoBqCMoq-3XlckxTn7My0JR/view?usp=sharing)
 
 ### Web
 - [Evidencias de pruebas Web](https://1drv.ms/b/c/1b5b56004214073a/Efy5IDBtqwZIt6eeBPkccckBa8gcZT63P6Q-O1VIPO663Q?e=VSP6xX)
