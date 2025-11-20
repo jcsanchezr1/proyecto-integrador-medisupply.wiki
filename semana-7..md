@@ -96,7 +96,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 Después de completar con éxito las semanas 3 y 4 (19 puntos cada una), el equipo mantuvo un buen ritmo. En el sprint 3, que abarcó las semanas 5, 6 y 7, el equipo mantuvo su consistencia.
 En la semana 5 se comprometieron con 16 puntos y los completaron. La semana 6 repitió el mismo compromiso de 16 puntos y también se cumplió al 100%.
 En la semana 7, el equipo aumentó el compromiso a 18 puntos de historia y logró completarlos todos, cerrando el sprint 3 con una ejecución del 100%. Esta semana mostró que el equipo puede incrementar su capacidad de entrega sin perder la consistencia que había demostrado en las semanas anteriores. El sprint 3 quedó cerrado con todas las semanas cumplidas al 100%, lo que confirma la estabilidad y confiabilidad del equipo en el cumplimiento de sus compromisos.
-- [Velocity Chart](https://drive.google.com/file/d/1Xx06ErNCynisQaOrAmt9l6QBwW_o6FZo/view?usp=sharing)
+- [Velocity Chart](https://drive.google.com/file/d/1vPub1DxTLy5gJIHX6-QBfQu9O0LBRsDe/view?usp=sharing)
 
 ## Value chart
 - [Value Chart]()
