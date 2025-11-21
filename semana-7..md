@@ -128,6 +128,8 @@ En el Sprint 3, el equipo completó los 50 puntos restantes, cerrando el release
 - [Estrategia de pruebas](https://drive.google.com/file/d/1jbGuI9yWE3u_r-e2kzFXPna4GZsNSZbQ/view?usp=sharing)
 - [Informe de evidencias de los experimentos (Integridad - Confidencialidad)](https://drive.google.com/file/d/1tlnYbuKK9eJMBcO3kOpi-p--y8kBPxJi/view?usp=sharing)
 - [Análisis y resultados de los experimentos (Integridad - Confidencialidad)](https://drive.google.com/file/d/1ymIgELvzn71BNlkUyZ8Rnf_V65dtoWVC/view?usp=sharing)
+- [Diagramas de arquitectura](https://drive.google.com/file/d/1XAR3bGaTcG1XZulhkM7JtnKfXmudvT-t/view?usp=drive_link)
+- [Documento final de arquitectura](https://drive.google.com/file/d/1Nkrobura84TYtCdaekbeszAh5gHvhapx/view?usp=sharing)
 
 ---
 # Video con evidencias
