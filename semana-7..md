@@ -131,6 +131,19 @@ En el Sprint 3, el equipo completó los 50 puntos restantes, cerrando el release
 - [Diagramas de arquitectura](https://drive.google.com/file/d/1XAR3bGaTcG1XZulhkM7JtnKfXmudvT-t/view?usp=drive_link)
 - [Documento final de arquitectura](https://drive.google.com/file/d/1Nkrobura84TYtCdaekbeszAh5gHvhapx/view?usp=sharing)
 
+## Collections de microservicios (Postman)
+
+| Microservicio       | Collection Postman |
+|--------------------|------------------|
+| Autenticador        | [MediSupply-Autenticador-API](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-autenticador-backend/blob/main/MediSupply-Autenticador-API.postman_collection.json) |
+| Proveedor           | [MediSupply-Providers](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-proveedores-backend/blob/develop/MediSupply-Providers.postman_collection.json) |
+| Inventarios         | [MediSupply-Inventory](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-inventarios-backend/blob/develop/MediSupply-Inventory.postman_collection.json) |
+| Pedidos             | [MediSupply-Orders](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-pedidos-backend/blob/develop/MediSupply-Orders.postman_collection.json) |
+| Plan de ventas      | [MediSupply-Sales-Plan](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-plan-ventas-backend/blob/develop/MediSupply-Sales-Plan.postman_collection.json) |
+| Logística           | [MediSupply-Logistics](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-logistica-backend/blob/develop/MediSupply-Logistics.postman_collection.json) |
+
+
+
 ---
 # Video con evidencias
 - [Video de presentación y evidencias]()
