@@ -120,6 +120,16 @@ En el Sprint 3, el equipo completó los 50 puntos restantes, cerrando el release
 
 ---
 
+# Documentación técnica
+
+- [Acta de constitución](https://drive.google.com/file/d/1srLpgu2ctztm08d8hn7qJHk-3vHQH2ta/view?usp=sharing)
+- [Manual de usuario](https://drive.google.com/file/d/1x3_aelLx3USyD22l4LUE1fWcNearqMXA/view?usp=sharing)
+- [Sistema de diseño](https://drive.google.com/file/d/1IAaSpT0UDtS7vKLtmlDEh4RbJFNEiYRX/view?usp=sharing)
+- [Estrategia de pruebas](https://drive.google.com/file/d/1jbGuI9yWE3u_r-e2kzFXPna4GZsNSZbQ/view?usp=sharing)
+- [Informe de evidencias de los experimentos (Integridad - Confidencialidad)](https://drive.google.com/file/d/1tlnYbuKK9eJMBcO3kOpi-p--y8kBPxJi/view?usp=sharing)
+- [Análisis y resultados de los experimentos (Integridad - Confidencialidad)](https://drive.google.com/file/d/1ymIgELvzn71BNlkUyZ8Rnf_V65dtoWVC/view?usp=sharing)
+
+---
 # Video con evidencias
 - [Video de presentación y evidencias]()
 
