@@ -89,6 +89,8 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 ## Burndown chart
 
+Al analizar el Burndown Chart del Sprint 3 – Semana 1, se observa que iniciamos con 50 puntos de historia. Durante la primera semana cerramos 2 de las 10 historias comprometidas, quemando 16 de los 50 puntos totales. Al finalizar la segunda semana cerramos 8 de las 10 historias, alcanzando un burn acumulado de 32 puntos. En la última semana del sprint logramos cerrar las 10 historias comprometidas, completando así los 50 puntos planificados. La línea roja del burndown se mantiene por debajo de la guideline, lo que indica que cerramos historias a un ritmo adecuado. Esto refleja un trabajo coordinado del equipo y un flujo de avance constante. Se completaron todas las historias comprometidas en el último sprint, así como el 100% de las historias del proyecto.
+
 - [BurndownChart - Primera parte]()
 - [BurndownChart - Segunda parte]()
 
