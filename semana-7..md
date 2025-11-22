@@ -23,7 +23,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 - [Pipeline Web](https://github.com/dfjaramillo/proyecto-integrador-medisupply-web/actions)
 
 ### Móvil
-- [Documento Ejecución CI evidencia App Móvil](https://drive.google.com/file/d/1bWWDaZp039dbNC4eLSXXixsWO-tn-dB1/view?usp=sharing)
+- [Documento Ejecución CI evidencia App Móvil](https://drive.google.com/file/d/1WDa-wIi0td7mX0Z7CWmvkXWn-enZAN7L/view?usp=sharing)
 - [Pipeline CI Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/actions/workflows/ci.yml)
 - [Pipeline Release Móvil](https://github.com/jcsanchezr1/proyecto-integrador-medisupply-app/actions/workflows/release.yml)
 
