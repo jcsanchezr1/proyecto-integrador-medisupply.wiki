@@ -81,7 +81,7 @@ Nota: Se relaciona proyecto de los scripts de la infraestructura del backend.
 
 
 ### Móvil
-- [Evidencias de pruebas Móvil](https://drive.google.com/file/d/1eHG--wuDxm8fY645zMk-6mPvcMak5gOR/view?usp=drive_link)
+- [Evidencias de pruebas Móvil](https://drive.google.com/file/d/1hBHweaZBkLx3d1-yAL--377C2JGd72UN/view?usp=sharing)
 
 ---
 # Evidencias de avance semanal
