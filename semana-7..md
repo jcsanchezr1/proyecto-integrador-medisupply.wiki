@@ -101,7 +101,7 @@ En la semana 7, el equipo aumentó el compromiso a 18 puntos de historia y logr�
 - [Velocity Chart](https://drive.google.com/file/d/1vPub1DxTLy5gJIHX6-QBfQu9O0LBRsDe/view?usp=sharing)
 
 ## Value chart
-- [Value Chart]()
+- [Value Chart](https://1drv.ms/i/c/1b5b56004214073a/EZZ2gI8D-WRFl9ezUSRl55MB2zl6orkxnCcn9Bjm0zWgxw?e=s3oblZ)
 
 ## Release Burndown chart
 Este gráfico muestra el avance del equipo en el release actual. Comenzamos con 124 puntos de historia. Al finalizar el Sprint 1 se completaron 36 puntos, quedando 88 pendientes. En el Sprint 2 se completaron 38 puntos adicionales, dejando 50 puntos para el Sprint 3.
