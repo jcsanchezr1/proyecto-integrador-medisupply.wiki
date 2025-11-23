@@ -146,7 +146,7 @@ En el Sprint 3, el equipo completó los 50 puntos restantes, cerrando el release
 
 ---
 # Video con evidencias
-- [Video de presentación y evidencias]()
+- [Video de presentación y evidencias](https://voicethread.com/myvoice/thread/31949712)
 
 # Video Demo
 - [Video demo]()
