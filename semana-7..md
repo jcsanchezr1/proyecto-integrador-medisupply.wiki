@@ -149,7 +149,7 @@ En el Sprint 3, el equipo completó los 50 puntos restantes, cerrando el release
 - [Video de presentación y evidencias](https://voicethread.com/myvoice/thread/31949712)
 
 # Video Demo
-- [Video demo]()
+- [Video demo](https://voicethread.com/myvoice/thread/31949799)
 
 # Retrospectiva Sprint 3
 - [Miro](https://miro.com/app/board/uXjVJnrj7x4=/)
