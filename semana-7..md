@@ -111,7 +111,7 @@ En el Sprint 3, el equipo completó los 50 puntos restantes, cerrando el release
 
 
 ## Code coverage chart
-- [Code coverage chart]()
+- [Code coverage chart](https://1drv.ms/b/c/1b5b56004214073a/EQzkycnVxA5PhohY-WCgynMBcbHym2t6Fw4DVcW7vfaEDQ?e=oDecry)
 
 ---
 
