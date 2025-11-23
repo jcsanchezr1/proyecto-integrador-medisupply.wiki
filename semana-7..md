@@ -152,4 +152,4 @@ En el Sprint 3, el equipo completó los 50 puntos restantes, cerrando el release
 - [Video demo]()
 
 # Retrospectiva Sprint 3
-- [Miro]()
+- [Miro](https://miro.com/app/board/uXjVJnrj7x4=/)
